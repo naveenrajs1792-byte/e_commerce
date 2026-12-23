@@ -1,0 +1,6 @@
+{
+  "name": "SOLEN",
+  "description": "3D scroll-animated performance footwear storefront featuring an interactive exploded sneaker studio, colorway configurator, and full shopping bag checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
